@@ -9,7 +9,7 @@
 |403 Forbidden   |   Does not have access to the information          |
 |404 Not Found   |   The requested resource could not be found        |
 
-# API
+# API Examples
 
 request: GET /api/get-all-athlete   
 response: status code 200
