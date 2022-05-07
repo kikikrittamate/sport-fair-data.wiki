@@ -11,7 +11,7 @@
 
 # API
 
-request: GET /api/get-all-athlete
+request: GET /api/get-all-athlete   
 response: status code 200
 ```
 {
@@ -30,7 +30,7 @@ response: status code 200
    }
 ```
 
-request: GET /api/get-all-country
+request: GET /api/get-all-country   
 response: status code 200
 ```
 {
@@ -43,7 +43,7 @@ response: status code 200
    }
 ```
 
-request: GET /api/athlete/{athlete_id}
+request: GET /api/athlete/{athlete_id}   
 response: status code 200 
 
 ```
